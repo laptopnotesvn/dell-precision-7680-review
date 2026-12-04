@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://laptopnotesvn.github.io/dell-precision-7680-review/sitemap.xml
